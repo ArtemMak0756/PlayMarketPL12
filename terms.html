@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Corvinarello – Odkryj świat gier jednym szybkim kliknięciem</title>
+    <meta name="description" content="Corvinarello to przestrzeń, w której znajdziesz rzetelnie opracowane recenzje gier mobilnych. Szczegółowe opisy, zalety i wady, opinie graczy oraz galerie grafik ułatwią Ci szybkie odnalezienie najbardziej wciągających tytułów.">
+    <meta name="keywords" content="gry mobilne, recenzje gier, platformówki, retro produkcje, aplikacje Android, zestaw gier">
+    <meta content="Corvinarello" name="author" />
+    <link href="./style.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="./assets/logo.png"
+      rel="icon"
+      sizes="any"
+      type="image/svg+xml"
+    />
+    <link href="./assets/logo.png" rel="apple-touch-icon" />
+    <link href="/site.webmanifest" rel="manifest" />
+  </head>
+  <body>
+  <div class="wrapper">
+    <!-- Header -->
+    <header class="header">
+      <nav class="nav">
+        <div class="nav-brand">
+          <img alt="Corvinarello" class="logo" src="./assets/logo.png" />
+          <span class="brand-name">Corvinarello</span>
+        </div>
+        <ul class="nav-menu">
+          <li><a class="nav-link" href="#home">Strona główna</a></li>
+          <li><a class="nav-link" href="#about">O nas</a></li>
+          <li><a class="nav-link" href="#games">Gry</a></li>
+          <li><a class="nav-link" href="#reviews">Opinie</a></li>
+          <li><a class="nav-link" href="#gallery">Galeria</a></li>
+        </ul>
+        <a class="btn btn-primary nav-contact" href="#contact">Kontakt</a>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section style="padding: 60px 0px">
+        <div class="container">
+          <h2 style="margin-bottom: 20px; margin-top: 60px">Regulamin</h2>
+          <p>
+            Niniejszy Regulamin określa zasady korzystania z serwisu internetowego [Nazwa strony].<br /><br />
+
+            1. Postanowienia ogólne<br />
+            Korzystanie z witryny oznacza akceptację zasad opisanych w niniejszym dokumencie.
+            Użytkownik zobowiązuje się do przestrzegania obowiązujących przepisów prawa
+            oraz ogólnie przyjętych norm, korzystając z serwisu w sposób odpowiedzialny i zgodny z jego przeznaczeniem.<br /><br />
+
+            2. Rejestracja i dostęp do funkcji<br />
+            Wybrane elementy serwisu mogą wymagać wcześniejszej rejestracji.
+            Podczas zakładania konta użytkownik ma obowiązek podawać prawdziwe, kompletne i aktualne dane,
+            co umożliwi prawidłowe korzystanie z dostępnych funkcjonalności.<br /><br />
+
+            3. Odpowiedzialność i zasady korzystania<br />
+            Administrator nie ponosi odpowiedzialności za ewentualne przerwy w działaniu witryny
+            wynikające z problemów technicznych lub okoliczności pozostających poza jego kontrolą.<br />
+            Zabronione jest publikowanie treści sprzecznych z prawem, obraźliwych
+            lub naruszających prawa innych osób odwiedzających serwis.<br /><br />
+
+            4. Prawa autorskie<br />
+            Wszystkie materiały umieszczone na stronie są chronione przepisami dotyczącymi praw autorskich.
+            Jakiekolwiek kopiowanie, przekształcanie czy rozpowszechnianie treści bez zgody właściciela
+            stanowi naruszenie prawa i jest surowo zabronione.<br /><br />
+
+            5. Postanowienia końcowe<br />
+            Administrator zastrzega sobie prawo do modyfikowania niniejszego Regulaminu.
+            Informacje o istotnych zmianach będą przekazywane użytkownikom z odpowiednim wyprzedzeniem,
+            a dalsze korzystanie z serwisu oznacza akceptację wprowadzonych aktualizacji.
+          </p>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <img src="./assets/logo.png" alt="Corvinarello" class="footer-logo" />
+            <span class="footer-brand-name">Corvinarello</span>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div class="footer-info">
+            <p>Prawa autorskie <strong>Corvinarello</strong>, 2025 © Wszelkie prawa zastrzeżone.</p>
+          </div>
+          <div class="footer-links">
+            <a href="./privacy.html">Polityka prywatności</a>
+            <a href="./terms.html">Regulamin</a>
+            <a href="./cookie.html">Polityka plików cookie</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+    <!-- Cookie Popup -->
+    <div class="cookie-popup" id="cookiePopup">
+      <div class="cookie-content">
+        <div class="cookie-icon">
+          <img src="./assets/cookie.png" alt="Cookie" />
+        </div>
+        <h3>PLIKI COOKIE</h3>
+        <p>
+          Używamy plików cookie, aby zapewnić sprawne działanie naszej strony,
+          analizować sposób korzystania z serwisu oraz wspierać jego kluczowe funkcje.
+          Pozostając w witrynie, akceptujesz stosowanie plików cookie
+          zgodnie z zasadami opisanymi w naszej Polityce Prywatności.
+        </p>
+
+        <div class="cookie-buttons">
+          <button class="btn btn-primary" id="acceptCookies">Akceptuję</button>
+          <button class="btn btn-secondary" id="rejectCookies">Odrzucam</button>
+        </div>
+      </div>
+    </div>
+    <script src="./index.js"></script>
+  </body>
+</html>
